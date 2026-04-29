@@ -1,0 +1,31 @@
+log_file: /var/log/nginx/hng-access.log
+window_size: 60
+baseline_window_minutes: 30
+baseline_recalc_interval: 60
+baseline_min_samples: 10
+zscore_threshold: 3.0
+rate_multiplier_threshold: 5.0
+error_rate_multiplier: 3.0
+ban_tiers:
+  - 600
+  - 1800
+  - 7200
+  - 0
+safe_ips:
+  - "127.0.0.1"
+  - "10.0.0.0/8"
+  - "172.16.0.0/12"
+  - "192.168.0.0/16"
+  - "102.91.124.14"
+  - "102.91.77.87"
+  - "172.20.10.2"
+safe_paths:
+  - "/health"
+  - "/metrics"
+  - "/status.php"
+dashboard_host: "0.0.0.0"
+dashboard_port: 5050
+slack_webhook_url: "https://hooks.slack.com/services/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"
+audit_log_file: /var/log/detector/audit.log
+cpu_usage: 0
+memory_usage: 0
