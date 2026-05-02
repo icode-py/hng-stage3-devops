@@ -56,5 +56,3 @@ detector/          # Detection engine (Python)
   dashboard.py     # Web UI
 nginx/             # Nginx config
   nginx.conf       # Reverse proxy + JSON logging
-Blog Post
-[Link to your blog post]
